@@ -21,7 +21,7 @@ Agent Skills are small instruction packs that teach a coding agent one job well,
 
 - [Official and Discovery](#official-and-discovery) - 4 skills from Anthropic and Vercel to start and to find more
 - [Planning and Coding Workflow](#planning-and-coding-workflow) - 26 skills that make agents plan, write less code and review their work
-- [Design and Frontend](#design-and-frontend) - 14 skills for interfaces that look designed, not generated
+- [Design and Frontend](#design-and-frontend) - 15 skills for interfaces that look designed, not generated
 - [Game Development](#game-development) - 2 skills that turns coding agents into a game studio
 - [Research, Memory and Writing](#research-memory-and-writing) - 19 skills for research, codebase maps, memory and clean prose
 - [Video and Security](#video-and-security) - 7 skills for programmatic video and authorised bug hunting
@@ -91,6 +91,7 @@ Agent Skills are small instruction packs that teach a coding agent one job well,
 | [teardown](https://github.com/elvarofficial/teardown) | Free MIT skill that turns any machine into an interactive 3D simulator you can take apart in one offline HTML page, with live panels and a recorded tour |
 | [Walk-In Skill](https://github.com/Motionsites-AI/walk-in-skill) | Free MIT skill that builds scroll-driven walk-in websites for shops, cafes, gyms and showrooms, with six open-source example sites |
 | [Scrolltide AI Studio](https://github.com/scrolltide/ai-studio-skill) | Free skill that builds scroll-film landing pages with parallax and self-drawing paths from real shipped builds, with 12 free builds |
+| [DESIGN:OS Brand](https://github.com/jangtrinh/design-os-brand) | Free, source-available (PolyForm Shield) skill that takes a brand brief to a logo, a label and a box and checks them for print |
 ---
 ## Game Development
 | Skill | What it does |
