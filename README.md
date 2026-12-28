@@ -110,6 +110,7 @@ Agent Skills are small instruction packs that teach a coding agent one job well,
 | [Humanizer](https://github.com/blader/humanizer) | Rewrites AI-sounding text so it reads like a person wrote it, without changing the facts |
 | [gutcheck](https://github.com/jain-eshan/gutcheck) | Market-research skill for Claude Code that plans a study, pulls live signals from the web and returns a verdict with evidence - free and open source |
 | [OpenAEO](https://github.com/wespreadjam/openaeo) | Free MIT skill that audits whether AI assistants recommend your product and returns a ranked fix list |
+| [Leadsets Skills](https://github.com/leadsets/leadsets-skills) | B2B prospecting, contact/company enrichment, email verification, and job-signal research skills for Claude Code |
 | [Schema Markup](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/blob/v3.0.4/skills/schema-markup/SKILL.md) | Checks structured data and proposes matching JSON-LD for a single web page. |
 | [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) | 5 clinical and nutrition SKILL.md agent skills (medical Q&A, lab-result interpretation, WHO Asia-Pacific BMI/TDEE and GLP-1 nutrition, maternal/family wellness, 8-language SEA health) backed by a zero-auth Remote MCP server - CC-BY-4.0 |
 | [Scientific Agent Skills](https://github.com/K-Dense-AI/scientific-agent-skills) | Free MIT library of 177 validated agent skills that turn Claude Code, Codex or Cursor into an AI scientist, covering biology, chemistry, medicine, drug discovery and data analysis |
