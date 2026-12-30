@@ -150,16 +150,16 @@ Agent Skills are small instruction packs that teach a coding agent one job well,
 
 ## Related Lists
 
-- [Awesome Free LLM APIs](https://github.com/amardeeplakshkar/awesome-free-llm-apis) - best free LLM APIs
-- [Awesome AI Agents](https://github.com/amardeeplakshkar/awesome-ai-agents) - AI coding agents
-- [Awesome Coding Agent Video Tools](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools) - tools that let coding agents make videos
-- [Awesome Remote Coding Agents](https://github.com/amardeeplakshkar/awesome-remote-coding-agents) - control coding agents from your phone
-- [Awesome AI Diagram Tools](https://github.com/amardeeplakshkar/awesome-ai-diagram-tools) - AI diagram tools for coding agents
-- [Awesome Cursor Coding Plugins](https://github.com/amardeeplakshkar/awesome-cursor-coding-plugins) - best Cursor coding plugins
-- [Awesome Agent Search Tools](https://github.com/amardeeplakshkar/awesome-agent-search-tools) - search tools for AI agents
-- [Awesome Long-Running AI Agents](https://github.com/amardeeplakshkar/awesome-long-running-ai-agents) - persistent AI agents
-- [Awesome Local AI Coworkers](https://github.com/amardeeplakshkar/awesome-local-ai-coworkers) - local AI coworkers
-- [Awesome Free Dev Tools](https://github.com/amardeeplakshkar/awesome-free-dev-tools) - free developer tools
+- [Awesome Free LLM APIs](https://github.com/amardeeplakshkar/awesome-free-llm-apis) - 60 free LLM API providers
+- [Awesome AI Agents](https://github.com/amardeeplakshkar/awesome-ai-agents) - 52 AI coding agents
+- [Awesome Coding Agent Video Tools](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools) - 68 tools that let coding agents make videos
+- [Awesome Remote Coding Agents](https://github.com/amardeeplakshkar/awesome-remote-coding-agents) - 64 tools to control coding agents from your phone
+- [Awesome AI Diagram Tools](https://github.com/amardeeplakshkar/awesome-ai-diagram-tools) - 48 AI diagram tools
+- [Awesome Cursor Coding Plugins](https://github.com/amardeeplakshkar/awesome-cursor-coding-plugins) - 39 Cursor coding plugins
+- [Awesome Agent Search Tools](https://github.com/amardeeplakshkar/awesome-agent-search-tools) - 34 search tools for AI agents
+- [Awesome Long-Running AI Agents](https://github.com/amardeeplakshkar/awesome-long-running-ai-agents) - 37 long-running AI agents
+- [Awesome Local AI Coworkers](https://github.com/amardeeplakshkar/awesome-local-ai-coworkers) - 48 local AI coworker tools
+- [Awesome Free Dev Tools](https://github.com/amardeeplakshkar/awesome-free-dev-tools) - 97 free developer tools
 
 ## Contributing
 
