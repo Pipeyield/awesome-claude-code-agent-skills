@@ -5,7 +5,7 @@
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![License: CC0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](http://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/Entries-83-blue.svg)](#contents)
+[![Entries](https://img.shields.io/badge/Entries-84-blue.svg)](#contents)
 
 **Keywords:** `claude code skills` · `agent skills` · `claude skills` · `ai coding agents` · `skills for claude code` · `codex skills` · `cursor skills`
 
@@ -23,7 +23,7 @@ Agent Skills are small instruction packs that teach a coding agent one job well,
 - [Planning and Coding Workflow](#planning-and-coding-workflow) - 28 skills that make agents plan, write less code and review their work
 - [Design and Frontend](#design-and-frontend) - 18 skills for interfaces that look designed, not generated
 - [Game Development](#game-development) - 4 skills for building games and animating characters
-- [Research, Memory and Writing](#research-memory-and-writing) - 22 skills for research, codebase maps, memory and clean prose
+- [Research, Memory and Writing](#research-memory-and-writing) - 23 skills for research, codebase maps, memory and clean prose
 - [Video and Security](#video-and-security) - 7 skills for programmatic video and authorised bug hunting
 - [Related Lists](#related-lists) - 10 related awesome lists
 
@@ -116,6 +116,7 @@ Agent Skills are small instruction packs that teach a coding agent one job well,
 | [Graphify](https://github.com/Graphify-Labs/graphify) | Turns a codebase or folder into a queryable knowledge graph the agent can explore instead of grepping |
 | [Claude-Mem](https://github.com/thedotmack/claude-mem) | Gives Claude Code persistent memory across sessions by recording and summarising past work locally |
 | [Humanizer](https://github.com/blader/humanizer) | Rewrites AI-sounding text so it reads like a person wrote it, without changing the facts |
+| [Advertised salary research](https://github.com/thejobsapi/skills/tree/main/skills/salary-research) | Compares posted pay by currency and period, keeping one-sided offers out of range medians |
 | [gutcheck](https://github.com/jain-eshan/gutcheck) | Market-research skill for Claude Code that plans a study, pulls live signals from the web and returns a verdict with evidence - free and open source |
 | [OpenAEO](https://github.com/wespreadjam/openaeo) | Free MIT skill that audits whether AI assistants recommend your product and returns a ranked fix list |
 | [Leadsets Skills](https://github.com/leadsets/leadsets-skills) | B2B prospecting, contact/company enrichment, email verification, and job-signal research skills for Claude Code |
